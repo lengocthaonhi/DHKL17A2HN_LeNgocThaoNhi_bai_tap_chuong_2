@@ -1,2 +1,2 @@
-# 23174600089_LeNgocThaoNhi_bai_so_1
+# 23174600089_LeNgocThaoNhi_bai_tap_chuong_2
 
